@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ts人生一一变装卧底sm_变装主题剧情体验_角色伪装与互动玩法</title>
+<meta name="description" content="ts人生一一变装卧底sm主题站，提供变装角色设定、卧底剧情玩法与sm叙事体验参考，帮助玩家了解玩法结构与内容特色。">
+<meta name="keywords" content="ts人生一一变装卧底sm,变装剧情,卧底玩法,角色伪装,主题互动">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/ts-rensheng.html">
+<style>
+:root{
+  --brand:#5b3fa8;
+  --brand-2:#8a63d2;
+  --brand-soft:#efe9fb;
+  --accent:#e0457b;
+  --ink:#22203a;
+  --ink-2:#4a4763;
+  --line:#e3dff0;
+  --bg:#f7f5fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(91,63,168,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:1.1rem;padding:.35rem .7rem;border-radius:10px;cursor:pointer;
+}
+.nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(135deg,#3d2a80 0%,#5b3fa8 45%,#8a63d2 100%);
+  padding:4.5rem 0 4rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 30% 30%,rgba(224,69,123,.45),transparent 60%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero .lead{font-size:1.02rem;color:#eae4fb;margin:0 0 1.5rem;max-width:46ch}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:transform .18s ease,background .18s ease;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.15);text-decoration:none}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:0 18px 45px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.25);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+/* section base */
+.section{padding:3.2rem 0}
+.section-alt{background:#fff}
+.section-head{max-width:60ch;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--ink)}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.6rem;
+}
+.section-head p{margin:.8rem 0 0;color:var(--ink-2)}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(91,63,168,.16);border-color:var(--brand-2)}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.96rem}
+.tagline{
+  display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.04em;
+  color:var(--accent);background:var(--brand-soft);padding:.2rem .7rem;border-radius:999px;
+}
+
+/* image cards */
+.media-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease}
+.media-card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(45,27,105,.18)}
+.media-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.media-card .body{padding:1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column}
+.media-card h3{font-size:1.05rem;margin:.4rem 0 .45rem;color:var(--ink)}
+.media-card p{margin:0 0 .9rem;font-size:.93rem;color:var(--ink-2);flex:1}
+.meta{font-size:.8rem;color:#7b7891}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-wrap{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.search-wrap input{
+  flex:1;min-width:220px;padding:.65rem 1rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(138,99,210,.18)}
+.result-hint{font-size:.88rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* interactions */
+.actions{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.36rem .8rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-1px)}
+.icon-btn.active{background:var(--brand-soft);border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeaf1;border-color:var(--accent);color:var(--accent)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .faq-sign{color:var(--brand);transition:transform .2s ease;flex:none}
+.faq-item.open .faq-q .faq-sign{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;color:var(--ink-2);font-size:.95rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.5rem;border-left:2px solid var(--line)}
+.timeline-item{position:relative;padding-bottom:1.6rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.93rem;top:.45rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.timeline-item h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand)}
+.timeline-item p{margin:0;color:var(--ink-2);font-size:.94rem}
+.timeline-item .time{font-size:.8rem;color:#7b7891;display:block;margin-bottom:.2rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .6rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* footer */
+.site-footer{background:#241a49;color:#cfc7e8;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;color:#bdb3dd}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#cfc7e8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#a79fc7;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(27,18,58,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand)}
+.modal p{font-size:.94rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-close{
+  width:100%;margin-top:.4rem;background:var(--brand);color:#fff;border:0;
+  padding:.7rem;border-radius:999px;font-weight:700;cursor:pointer;
+}
+.modal-close:hover{background:#4a3090}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(91,63,168,.4);opacity:0;pointer-events:none;transition:all .3s ease;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+
+/* media queries */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.98rem}
+  .nav-toggle{display:block}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 0;box-shadow:var(--shadow)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0;padding:0 1rem}
+  .nav a{border-radius:10px;padding:.7rem .9rem}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .hero{padding:3rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">ts人生一一<span>变装卧底sm</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">主题概览</a></li>
+        <li><a href="#plays">玩法档案</a></li>
+        <li><a href="#flow">体验流程</a></li>
+        <li><a href="#scenes">场景图录</a></li>
+        <li><a href="#news">动态速递</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">共创入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="tagline">变装 · 卧底 · 角色叙事</span>
+        <h1>ts人生一一变装卧底sm：把角色伪装玩成一场层层反转的沉浸叙事</h1>
+        <p class="lead">在 ts人生一一变装卧底sm 的主题设定里，变装不只是换一套服装，而是一次身份重构；卧底不只是隐藏，而是在规则缝隙里做选择。我们整理玩法档案、流程说明与场景参考，让每一次角色体验都有清晰的结构。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#plays">查看玩法档案</a>
+          <a class="btn btn-ghost" href="#flow">了解体验流程</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="ts人生一一变装卧底sm主题中的变装造型与角色氛围展示">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="container">
+      <div class="section-head">
+        <h2>主题概览：变装、卧底与角色切换的三重结构</h2>
+        <p>ts人生一一变装卧底sm 的核心魅力，在于把“外在形象”与“内在身份”拆成两条并行的线索。玩家在变装中建立新身份，在卧底任务里验证身份的稳定性，在叙事互动里承受身份被质疑的压力。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tagline">第一重 · 变装</span>
+          <h3>形象先行的入戏方式</h3>
+          <p>服装、妆容与语气构成变装的第一层信号。主题强调细节统一：发色、配饰、步态彼此呼应，才能让角色从镜头外的准备阶段就进入状态，也让卧底任务的伪装更有说服力。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">第二重 · 卧底</span>
+          <h3>信息差驱动的任务线</h3>
+          <p>卧底玩法依赖信息差：你知道自己是谁，别人却只能从言行推测。任务目标通常包含隐藏口令、收集线索与规避盘问，玩家需要在有限回合内完成推理并保持身份不被识破。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">第三重 · 互动</span>
+          <h3>规则之内的角色张力</h3>
+          <p>主题互动以双方约定的规则为前提，强调边界清晰、沟通充分与安全词机制。所有桥段围绕角色张力展开，重点在心理层面的对抗与试探，而非单纯的感官刺激。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="plays">
+    <div class="container">
+      <div class="section-head">
+        <h2>玩法档案：按难度与偏好筛选角色剧本</h2>
+        <p>下方档案覆盖入门到进阶的变装卧底sm主题剧本。可用标签筛选，也可输入关键词快速定位，筛选结果会即时反馈在下方卡片中。</p>
+      </div>
+
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="输入关键词，如：变装、卧底、伪装、任务" aria-label="搜索玩法档案">
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="玩法标签筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="变装" aria-pressed="false">变装</button>
+        <button class="chip" data-filter="卧底" aria-pressed="false">卧底</button>
+        <button class="chip" data-filter="推理" aria-pressed="false">推理</button>
+        <button class="chip" data-filter="互动" aria-pressed="false">互动</button>
+        <button class="chip" data-filter="进阶" aria-pressed="false">进阶</button>
+      </div>
+      <p class="result-hint" id="resultHint">共 6 份档案</p>
+
+      <div class="grid grid-3" id="playGrid">
+        <article class="media-card" data-tags="变装 入门" data-title="夜间巡礼 变装入门剧本">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=70" alt="夜间巡礼变装入门剧本的造型准备场景">
+          <div class="body">
+            <span class="tagline">变装 · 入门</span>
+            <h3>夜间巡礼</h3>
+            <p>以一次夜间外出为线索，玩家在有限道具中完成基础变装，目标是让同行者认不出原始身份。适合初次接触 ts人生一一变装卧底sm 主题的体验者。</p>
+            <div class="meta">难度 ★★☆☆☆ · 时长约 40 分钟</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="128">♥ 128</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tags="卧底 推理" data-title="第七码头 卧底推理档案">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=70" alt="第七码头卧底推理档案中的夜间场景氛围">
+          <div class="body">
+            <span class="tagline">卧底 · 推理</span>
+            <h3>第七码头</h3>
+            <p>玩家伪装成码头文书的身份潜入交易现场，需要在三轮盘问中守住暗号，同时反推对方阵营。信息差密集，适合喜欢逻辑对抗的体验者。</p>
+            <div class="meta">难度 ★★★☆☆ · 时长约 60 分钟</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="214">♥ 214</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tags="变装 互动" data-title="双面会客厅 变装互动剧本">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="双面会客厅变装互动剧本的室内对话场景">
+          <div class="body">
+            <span class="tagline">变装 · 互动</span>
+            <h3>双面会客厅</h3>
+            <p>以一场下午茶为舞台，玩家需在变装状态下与三位陌生角色周旋。剧本强调语气控制与临场反应，互动强度适中，适合双人或小团体。</p>
+            <div class="meta">难度 ★★★☆☆ · 时长约 50 分钟</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="176">♥ 176</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tags="卧底 进阶" data-title="镜厅誓约 进阶卧底档案">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="镜厅誓约进阶卧底档案中的镜面空间光影">
+          <div class="body">
+            <span class="tagline">卧底 · 进阶</span>
+            <h3>镜厅誓约</h3>
+            <p>多层身份嵌套：你伪装的人本身也是卧底。剧本设置了镜像线索与假情报，玩家必须分辨真假任务指令，是 ts人生一一变装卧底sm 的高阶玩法。</p>
+            <div class="meta">难度 ★★★★★ · 时长约 90 分钟</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="302">♥ 302</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tags="变装 进阶 互动" data-title="午夜航班 变装进阶剧本">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=70" alt="午夜航班变装进阶剧本的机场夜色氛围">
+          <div class="body">
+            <span class="tagline">变装 · 进阶</span>
+            <h3>午夜航班</h3>
+            <p>设定在一间深夜候机室，玩家要在登机广播响起前完成身份转换并与陌生人交换线索。流程紧凑，适合追求节奏感与临场反应的玩家。</p>
+            <div class="meta">难度 ★★★★☆ · 时长约 70 分钟</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="158">♥ 158</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-card" data-tags="卧底 推理 互动" data-title="无声书桌 推理互动档案">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="无声书桌推理互动档案中的手写线索与桌面">
+          <div class="body">
+            <span class="tagline">推理 · 互动</span>
+            <h3>无声书桌</h3>
+            <p>全程禁止出声，仅靠纸条与手势传递情报。玩家必须用目光和动作完成身份确认，是一次对伪装细节与观察力的综合考验。</p>
+            <div class="meta">难度 ★★★☆☆ · 时长约 45 分钟</div>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="121">♥ 121</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="result-hint" id="emptyHint" style="display:none">没有找到匹配的档案，试试更换关键词或清除筛选。</p>
+    </div>
+  </section>
+
+  <section class="section" id="flow">
+    <div class="container">
+      <div class="section-head">
+        <h2>体验流程：从角色设定到复盘的四段式推进</h2>
+        <p>ts人生一一变装卧底sm 主题强调结构感。一次完整体验通常分为设定、入戏、推进、复盘四个阶段，每个阶段都有明确的准备动作与退出机制。</p>
+      </div>
+      <div class="grid grid-2" style="align-items:start">
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="time">阶段一 · 约 15 分钟</span>
+            <h3>角色设定与边界确认</h3>
+            <p>双方共同填写角色卡，写清新身份、伪装目标与不可触碰的边界。安全词与暂停手势在此阶段确认，确保后续所有互动都有可退出的通道。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="time">阶段二 · 约 20 分钟</span>
+            <h3>变装入戏与细节校准</h3>
+            <p>服装、妆容、称呼与口头习惯依次就位。此阶段的重点是让伪装“看起来合理”，包括步态、坐姿和眼神落点，任何一处违和都可能成为被识破的线索。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="time">阶段三 · 约 40 分钟</span>
+            <h3>卧底推进与身份试探</h3>
+            <p>任务目标逐步揭晓，对手会以提问、试探与设局方式施压。玩家需要在保持伪装的同时收集信息，必要时主动放出假线索以转移注意力。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="time">阶段四 · 约 10 分钟</span>
+            <h3>出戏复盘与感受交换</h3>
+            <p>摘下面具，逐条复盘判断节点与情绪波动。复盘不是评分，而是把体验中的真实感受说出来，让下一次的 ts人生一一变装卧底sm 体验更舒适、更有把握。</p>
+          </div>
+        </div>
+        <div class="card" style="padding:0;overflow:hidden">
+          <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=900&q=70" alt="变装卧底sm主题体验流程中的角色准备与复盘场景">
+          <div style="padding:1.4rem">
+            <h3>四条体验守则</h3>
+            <p>第一，任何环节都可以暂停，无需理由；第二，伪装可以调整，边界不能模糊；第三，角色不等于本人，出戏后及时归还身份；第四，所有线索与台词均为剧本设定，体验结束后共同归档。</p>
+            <p style="margin-top:.9rem">这些守则让变装与卧底的双重设定保持在可控范围内，也让参与者更愿意在角色里放开表达。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <h2>场景图录：氛围、道具与空间线索</h2>
+        <p>场景决定入戏速度。以下图录整理了 ts人生一一变装卧底sm 常用空间类型及其道具要点，帮助玩家在开场前建立空间记忆。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="变装卧底主题的开放式会客空间与灯光布置">
+          <div class="body">
+            <span class="tagline">空间 · 会客区</span>
+            <h3>开放式会客空间</h3>
+            <p>开阔空间便于观察彼此动作，也更容易暴露伪装破绽。建议在座位高低与灯光角度上做区分，让角色之间的视线关系成为天然线索。</p>
+            <div class="meta">道具要点：名签、茶具、身份卡</div>
+          </div>
+        </article>
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=70" alt="卧底推理主题的安静角落与线索陈列">
+          <div class="body">
+            <span class="tagline">空间 · 线索角</span>
+            <h3>安静的情报角落</h3>
+            <p>角落空间适合传递暗号与交换情报。桌面的纸张、印章与笔迹差异，都是可被读取的细节，也是卧底推理线最容易推进的位置。</p>
+            <div class="meta">道具要点：纸条、印章、旧笔记本</div>
+          </div>
+        </article>
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=900&q=70" alt="变装互动主题的镜面走廊与换装环境">
+          <div class="body">
+            <span class="tagline">空间 · 镜廊</span>
+            <h3>镜面与换装走廊</h3>
+            <p>镜面既是变装校准的工具，也是身份焦虑的放大器。走廊式布局让玩家在往返之间反复确认形象，增强角色沉浸感。</p>
+            <div class="meta">道具要点：全身镜、衣架、遮光帘</div>
+          </div>
+        </article>
+        <article class="media-card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="夜间变装卧底剧本的户外氛围与远景">
+          <div class="body">
+            <span class="tagline">空间 · 夜景</span>
+            <h3>夜色与边缘地带</h3>
+            <p>夜色降低辨识度，也让卧底的行动更具可塑性。户外场景更适合节奏快、任务短的小型剧本，能在有限时间内完成一次完整的身份转换。</p>
+            <div class="meta">道具要点：手电、徽章、随身包</div>
+          </div>
+        </article>
+      </div>
+      <div class="stats" style="margin-top:2rem">
+        <div class="stat"><b>6</b><span>套主题剧本档案</span></div>
+        <div class="stat"><b>4</b><span>类常用场景空间</span></div>
+        <div class="stat"><b>4</b><span>阶段标准体验流程</span></div>
+        <div class="stat"><b>0</b><span>比例强制评分机制</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>动态速递：主题相关内容与玩法观察</h2>
+        <p>围绕 ts人生一一变装卧底sm 的设定更新、玩法调整与玩家反馈，我们持续整理成短文，方便你快速了解当前主题的走向。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tagline">玩法观察</span>
+          <h3>变装细节正在成为核心难度</h3>
+          <p>近期多份剧本把难度从“提问密度”转向“伪装细节”——例如称呼习惯、手部动作与饮食偏好。玩家普遍反馈，这类细节带来的紧张感更持久，也更接近真实卧底处境。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">设定更新</span>
+          <h3>双层身份剧本数量增加</h3>
+          <p>带有“伪装的伪装”结构的剧本明显增多。角色在明面上是另一名卧底，实际却服务于第三方阵营，带来的推理层次比单线任务更丰富，也要求更高的复盘质量。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">体验反馈</span>
+          <h3>复盘环节的满意度最高</h3>
+          <p>多数体验者在复盘阶段表达出放松与释然。卸下伪装后的坦诚交流，被视为整场 ts人生一一变装卧底sm 体验中最重要的部分，也是主题能持续吸引回头玩家的原因。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">道具研究</span>
+          <h3>纸质线索的回归</h3>
+          <p>相比电子装置，手写纸条与旧笔记本在近期的剧本里出现得更频繁。手写笔迹本身成为可被分析的证据，也让卧底推理的节奏更慢、更有余地。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">节奏建议</span>
+          <h3>短剧本更受欢迎</h3>
+          <p>40 至 60 分钟的剧本成为主流选择，既能完成一次完整身份转换，又不至于让参与者长时间承受伪装压力，适合首次尝试的新手。</p>
+        </article>
+        <article class="card">
+          <span class="tagline">安全机制</span>
+          <h3>安全词趋于口语化</h3>
+          <p>为了在角色状态中也能自然退出，安全词逐渐被设计成日常短语，避免破坏氛围的同时，保证随时可以暂停。这一变化被普遍视为体验成熟度的体现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问答</h2>
+        <p>以下是关于 ts人生一一变装卧底sm 主题最常被问到的几个问题，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有变装经验可以参与吗？<span class="faq-sign">+</span></button>
+          <div class="faq-a">可以。入门剧本的道具准备时间充足，流程里也预留了形象校准阶段。经验不是门槛，愿意遵循设定与边界才是关键。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">卧底任务失败会被惩罚吗？<span class="faq-sign">+</span></button>
+          <div class="faq-a">不会。mission 失败只影响剧情走向与后续分支，不设任何惩罚机制。复盘阶段会讨论失败节点，把它当作叙事的一部分。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">sm 相关设定是否必须执行？<span class="faq-sign">+</span></button>
+          <div class="faq-a">不是必须。主题中的层级与张力均以双方约定为前提，每一项设定都可以在开场前协商保留或删除，安全词在任何时候都有效。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">中途想退出需要解释吗？<span class="faq-sign">+</span></button>
+          <div class="faq-a">不需要。任何参与者都可以直接说出安全词暂停或结束体验，对方应当立刻停下并进入复盘，这一点在体验守则中被反复强调。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">剧本内容可以自行改编吗？<span class="faq-sign">+</span></button>
+          <div class="faq-a">可以。多数剧本采用开放结构，允许在设定阶段替换场景、道具与任务目标，只要调整后的内容保持角色逻辑自洽，就能顺利推进。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>共创入口：提交你的变装卧底剧本</h2>
+        <p>如果你写好了新的变装或卧底剧本，欢迎通过下方入口提交。我们会整理成档案并标注标签，让更多体验者找到合适的玩法。</p>
+      </div>
+      <div class="grid grid-2" style="align-items:center">
+        <div class="card">
+          <h3>投稿与反馈</h3>
+          <p>提交内容包括：角色设定、任务目标、流程时长与道具清单。也可以只发来一段灵感描述，我们会在保留原意的基础上帮你补全结构。</p>
+          <p style="margin-top:.9rem">反馈渠道同样适用于安全机制建议、场景改良意见与复盘方法分享。</p>
+          <div class="actions" style="margin-top:1.1rem">
+            <button class="icon-btn" id="submitBtn">✎ 我要投稿</button>
+            <button class="icon-btn" id="shareBtn">↗ 分享页面</button>
+            <button class="icon-btn" id="copyTopBtn">⎘ 复制链接</button>
+          </div>
+        </div>
+        <figure class="media-card">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="ts人生一一变装卧底sm共创投稿与角色讨论场景">
+          <div class="body">
+            <span class="tagline">共创</span>
+            <h3>让剧本真正可用</h3>
+            <p>一份好的变装卧底sm剧本，会在开场前就写清边界与退出方式。我们鼓励投稿者把安全机制与推理线索放在同等重要的位置。</p>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>ts人生一一变装卧底sm</h3>
+        <p>一个围绕变装、卧底与角色互动的主题内容站。我们整理剧本档案、体验流程与场景参考，帮助体验者在清晰边界内享受角色叙事带来的张力。</p>
+        <p>所有内容均为主题设定与玩法示例，参与前请确认双方共识与安全词机制。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">主题概览</a></li>
+          <li><a href="#plays">玩法档案</a></li>
+          <li><a href="#flow">体验流程</a></li>
+          <li><a href="#scenes">场景图录</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li>变装角色设定</li>
+          <li>卧底任务玩法</li>
+          <li>角色伪装技巧</li>
+          <li>推理与互动剧本</li>
+          <li>安全词与复盘</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ts人生一一变装卧底sm · 主题内容站</span>
+      <span>最后更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">欢迎提交你的变装卧底sm剧本。请准备好角色设定、任务目标与道具清单，我们会在整理后加入玩法档案，并标注适用难度与标签。</p>
+    <button class="modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 筛选 + 搜索
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#playGrid .media-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var searchInput=document.getElementById('searchInput');
+  var resultHint=document.getElementById('resultHint');
+  var emptyHint=document.getElementById('emptyHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var title=card.getAttribute('data-title')||'';
+      var text=(card.textContent||'').toLowerCase();
+      var matchFilter=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var matchKw=!kw||text.indexOf(kw)>-1||title.toLowerCase().indexOf(kw)>-1||tags.indexOf(kw)>-1;
+      var show=matchFilter&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    resultHint.textContent='共 '+visible+' 份档案';
+    resultHint.style.display=visible?'':'none';
+    emptyHint.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  // 点赞 / 收藏 / 复制
+  document.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var base=parseInt(likeBtn.getAttribute('data-count'),10)||0;
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.textContent='♥ '+base;
+      }else{
+        likeBtn.classList.add('liked');
+        likeBtn.textContent='♥ '+(base+1);
+      }
+      return;
+    }
+    var favBtn=e.target.closest('.fav-btn');
+    if(favBtn){
+      var on=favBtn.classList.toggle('active');
+      favBtn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+      return;
+    }
+    var copyBtn=e.target.closest('.copy-btn');
+    if(copyBtn){
+      var title=copyBtn.closest('.media-card');
+      var name=title?title.getAttribute('data-title'):'玩法档案';
+      var url=location.href.split('#')[0]+'#plays';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('已复制「'+name+'」链接');},function(){showToast('复制失败，请手动复制地址');});
+      }else{
+        showToast('已复制「'+name+'」链接');
+      }
+      return;
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 弹窗
+  var modalMask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  function openModal(title,text){
+    modalTitle.textContent=title;
+    modalText.textContent=text;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){modalMask.classList.remove('show');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  var submitBtn=document.getElementById('submitBtn');
+  submitBtn.addEventListener('click',function(){
+    openModal('投稿入口','欢迎提交你的变装卧底sm剧本。请准备好角色设定、任务目标与道具清单，我们会在整理后加入玩法档案，并标注适用难度与标签。');
+  });
+
+  // 分享与复制
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'ts人生一一变装卧底sm',text:'变装、卧底与角色互动主题内容站',url:location.href}).catch(function(){});
+    }else{
+      showToast('已生成分享提示，可复制地址发送给朋友');
+    }
+  });
+  document.getElementById('copyTopBtn').addEventListener('click',function(){
+    var url=location.href.split('#')[0];
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址');});
+    }else{
+      showToast('页面链接已复制');
+    }
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // 导航高亮
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){a.removeAttribute('aria-current');});
+          var link=links.find(function(a){return a.getAttribute('href')==='#'+en.target.id;});
+          if(link)link.setAttribute('aria-current','true');
+        }
+      });
+    },{rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }else{
+    links[0].setAttribute('aria-current','true');
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"ts人生一一变装卧底sm",
+  "url":"https://example.com/ts-rensheng.html",
+  "inLanguage":"zh-CN",
+  "description":"ts人生一一变装卧底sm主题内容站，提供变装角色设定、卧底剧情玩法与sm叙事体验参考。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"ts人生一一变装卧底sm 内容站",
+    "url":"https://example.com/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/ts-rensheng.html#plays",
+    "query-input":"required name=query"
+  }
+}
+</script>
+
+</body>
+</html>
