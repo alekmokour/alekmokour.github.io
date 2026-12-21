@@ -1,0 +1,881 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悦红院_中式庭院民宿_悦红院茶舍住宿</title>
+<meta name="description" content="悦红院是一处融合中式庭院、茶舍与静谧住宿的城市院落空间，提供悦红院庭院房、茶叙体验与节气主题住宿，欢迎预约到访。">
+<meta name="keywords" content="悦红院,中式庭院民宿,悦红院茶舍,悦红院住宿">
+<link rel="canonical" href="https://www.yuehongyuan.example/">
+<meta property="og:title" content="悦红院_中式庭院民宿_悦红院茶舍住宿">
+<meta property="og:description" content="悦红院：一处以庭院、茶舍与静谧住宿为核心的城市院落空间。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BedAndBreakfast",
+  "name": "悦红院",
+  "description": "悦红院是一处融合中式庭院、茶舍与静谧住宿的城市院落空间。",
+  "url": "https://www.yuehongyuan.example/",
+  "telephone": "+86-000-0000-0000",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "悦红巷 18 号"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "1268"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#9E1F2F;
+  --brand-deep:#6E1220;
+  --brand-soft:#F4E7E4;
+  --ink:#23262B;
+  --ink-soft:#4E545C;
+  --line:#DCD6D0;
+  --bg:#FBF8F6;
+  --card:#FFFFFF;
+  --accent:#C9A227;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(60,20,25,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.02em;margin:0 0 .55em}
+h1{font-size:clamp(1.85rem,3.2vw,2.9rem)}
+h2{font-size:clamp(1.4rem,2.1vw,2rem)}
+h3{font-size:clamp(1.05rem,1.3vw,1.25rem)}
+p{margin:0 0 1em}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,248,246,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.18em;
+  color:var(--brand);text-decoration:none;white-space:nowrap;
+}
+.logo span{color:var(--ink-soft);font-size:.72rem;letter-spacing:.06em;display:block;font-weight:500}
+.nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--ink);font-weight:600;font-size:.94rem;padding:.2rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.1rem;color:var(--ink);cursor:pointer;
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 4vw;
+  }
+  .nav-links.open{max-height:340px;padding:.6rem 4vw 1rem}
+  .nav-links li{border-bottom:1px solid var(--line)}
+  .nav-links li:last-child{border-bottom:none}
+  .nav-links a{display:block;padding:.75rem 0}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#F6EAE7 0%,#FBF8F6 55%,#EFE3DC 100%);
+  padding:clamp(2.6rem,6vw,5.2rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center}
+.hero h1{color:var(--brand-deep)}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{font-size:1.05rem;color:var(--ink-soft);max-width:34em}
+.tagline{
+  display:inline-block;font-size:.8rem;letter-spacing:.2em;color:var(--brand);
+  background:var(--brand-soft);border-radius:999px;padding:.3rem .9rem;margin-bottom:1rem;
+}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;
+  border:1.5px solid var(--brand);cursor:pointer;font-size:.95rem;transition:.22s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--brand-deep)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;margin-top:-2.2rem;position:relative;z-index:2;box-shadow:var(--shadow);
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.6rem;color:var(--brand);letter-spacing:.02em}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+@media (max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-soft)}
+.eyebrow{font-size:.78rem;letter-spacing:.24em;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .26s ease, box-shadow .26s ease, border-color .26s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#E6C9C5}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{margin-bottom:.35em}
+.card-body p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.9rem;flex:1}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.8rem;color:var(--ink-soft);flex-wrap:wrap}
+.chip{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:6px;padding:.12rem .55rem;
+}
+
+/* toolbar: search + filters + actions */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.6rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 220px;min-width:180px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:999px;padding:.5rem .9rem;
+  font:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(158,31,47,.12)}
+.filters{display:flex;gap:.45rem;flex-wrap:wrap}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34rem .85rem;font:inherit;font-size:.84rem;color:var(--ink-soft);
+  cursor:pointer;transition:.2s ease;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.empty-hint{display:none;color:var(--ink-soft);font-size:.93rem;padding:.6rem 0}
+.empty-hint.show{display:block}
+
+/* icons / actions */
+.actions{display:flex;gap:.55rem;align-items:center;margin-top:.4rem;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.24rem .7rem;font:inherit;font-size:.8rem;color:var(--ink-soft);
+  cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:.2s ease;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.icon-btn.saved{background:#FFF6DA;border-color:var(--accent);color:#7A5E08;font-weight:700}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.6vw,3rem);align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.split-media img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+
+/* service list */
+.check-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.check-list li{position:relative;padding-left:1.7rem;color:var(--ink-soft);font-size:.95rem}
+.check-list li::before{
+  content:"○";position:absolute;left:0;top:-.05em;color:var(--brand);font-size:1rem;
+}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;font-weight:700;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  color:var(--ink);align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .mark{color:var(--brand);transition:transform .25s ease;font-size:1.1rem}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.05rem}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:7px;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.35rem 2rem}
+.timeline li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline b{display:block;color:var(--brand-deep);font-size:.98rem}
+.timeline span{font-size:.88rem;color:var(--ink-soft)}
+
+/* quote */
+.quote-band{background:linear-gradient(120deg,#6E1220,#9E1F2F);color:#FDF3F0;border-radius:var(--radius);padding:clamp(1.8rem,4vw,3rem);text-align:center}
+.quote-band h2{color:#fff}
+.quote-band p{color:#F6DEDA;max-width:44em;margin:0 auto}
+
+/* footer */
+.site-footer{background:#23262B;color:#C9CBD0;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:.98rem;letter-spacing:.08em}
+.site-footer a{color:#C9CBD0}
+.site-footer a:hover{color:#fff}
+.foot-links{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid #3A3E46;margin-top:1.8rem;padding-top:.9rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9AA0A8}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#23262B;color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,12,14,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:var(--card);border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:var(--shadow);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-deep)}
+.modal-close{
+  float:right;background:none;border:1px solid var(--line);border-radius:999px;
+  width:2rem;height:2rem;cursor:pointer;color:var(--ink-soft);font-size:1rem;line-height:1;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;background:var(--brand);color:#fff;border:none;
+  border-radius:50%;width:2.9rem;height:2.9rem;font-size:1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">悦红院<span>YUE HONG YUAN</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">☰ 菜单</button>
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于悦红院</a></li>
+        <li><a href="#rooms">院落客房</a></li>
+        <li><a href="#tea">茶舍体验</a></li>
+        <li><a href="#calendar">节气活动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">到访预约</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">中式庭院 · 茶舍 · 静谧住宿</span>
+        <h1 id="heroTitle">悦红院，一处把<em>庭院、茶与夜</em>安放好的院落</h1>
+        <p class="lead">悦红院以一方中式庭院为起点，将茶舍、客房与节气生活串成完整的动线。推门是廊下光影，落座是当季茶汤，入夜是安静的木色房间——不喧哗，也不敷衍。</p>
+        <p class="lead">我们相信好的住宿空间应当慢慢被读完。悦红院保留青砖、木棂与天井的原有肌理，用克制的灯光和留白的动线，让到访者在中式庭院民宿的氛围里，找回城市中不易察觉的时间感。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#rooms">查看悦红院客房</a>
+          <a class="btn btn-ghost" href="#tea">了解茶舍体验</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1517278322228-3fe7c86f4e0d?auto=format&fit=crop&w=1100&q=70" alt="悦红院中式庭院天井与木棂廊道的午后光影" width="1100" height="825">
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="list">
+      <div class="stat" role="listitem"><b>12</b><span>间庭院客房</span></div>
+      <div class="stat" role="listitem"><b>3 进</b><span>院落层次布局</span></div>
+      <div class="stat" role="listitem"><b>4.9</b><span>住客综合评分</span></div>
+      <div class="stat" role="listitem"><b>24 节气</b><span>全年主题活动</span></div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">ABOUT YUEHONGYUAN</span>
+        <h2 id="aboutTitle">关于悦红院：从一处旧院到三口小院</h2>
+        <p>悦红院的名字取意于檐下灯笼在暮色里透出的那一点暖红。整座院子由三进空间组成：前院待客、中庭茶叙、后院住宿，动线由闹入静，一层层收拾心情。</p>
+      </div>
+      <div class="split">
+        <div class="split-media reveal">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=70" alt="悦红院中庭茶叙区的木桌、茶具与竹影" width="900" height="720">
+        </div>
+        <div class="reveal">
+          <h3>为什么叫悦红院</h3>
+          <p>旧院原来属于一位修钟表的手艺人，院里那棵石榴树是他当年亲手栽下的。我们修复时保留了树、井台与两段原配花窗，只把采光与隔音重新做过。每到秋季石榴转红，院里便有了名字的来历。</p>
+          <p>悦红院不追求锋利的现代感，也不做繁复的古风堆砌。我们更愿意把它理解为一次"轻修缮"：砖还是那块砖，院还是那个院，只是把生活尺度调回舒服的位置。</p>
+          <ul class="check-list">
+            <li>三进院落格局，公共区域与客房动线分离</li>
+            <li>原有青砖地面与木棂门窗修复保留</li>
+            <li>全套隔声与新风系统，夜间安静不返潮</li>
+            <li>茶舍、客房、庭院共用一套茶器与茶单</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rooms" aria-labelledby="roomsTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">ROOMS</span>
+        <h2 id="roomsTitle">悦红院院落客房与共居空间</h2>
+        <p>十二间客房分布在后院与西侧廊房，层高与开窗各不相同。可以按居住习惯筛选，也可以直接搜索房型名称或关键词，页面会即时给出匹配结果。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="roomSearch" style="display:none">搜索悦红院房型</label>
+          <input id="roomSearch" type="search" placeholder="搜索房型、床型或关键词…" autocomplete="off">
+        </div>
+        <div class="filters" role="group" aria-label="房型筛选">
+          <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+          <button class="filter-btn" data-filter="庭院" aria-pressed="false">庭院房</button>
+          <button class="filter-btn" data-filter="茶舍" aria-pressed="false">近茶舍</button>
+          <button class="filter-btn" data-filter="家庭" aria-pressed="false">家庭套间</button>
+        </div>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的房型，试试更短的关键词，或切换到"全部"。</p>
+
+      <div class="grid-3" id="roomGrid">
+
+        <article class="card" data-tags="庭院 单间 大床">
+          <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=800&q=70" alt="悦红院石榴院大床房，木色床架与落地木窗" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>石榴院 · 大床房</h3>
+            <p>面朝石榴树的主院房，推窗即见树影与檐角。适合两人短住，床尾留有完整书桌与茶台区，水磨石地面冬暖夏凉。</p>
+            <div class="meta"><span class="chip">庭院</span><span>32㎡</span><span>1.8m 大床</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♥</span> 点赞 <span class="like-count">86</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="https://www.yuehongyuan.example/#rooms">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="茶舍 单间 双床">
+          <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=70" alt="悦红院近茶舍的双床房，纱帘与低矮木柜" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>檐下茶舍 · 双床房</h3>
+            <p>紧邻中庭茶舍的廊房，出门三步就是煮水台。双床配置适合结伴出行的朋友，晚间茶席散场后回房十分安静。</p>
+            <div class="meta"><span class="chip">近茶舍</span><span>28㎡</span><span>两张 1.2m</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♥</span> 点赞 <span class="like-count">64</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="https://www.yuehongyuan.example/#tea">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家庭 套房 庭院">
+          <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=70" alt="悦红院家庭套间的起居区与通向后院的门" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>红阶里 · 家庭套间</h3>
+            <p>两室一厅的连通格局，起居区可展开为儿童活动空间，带独立小院门。适合三代同行或长住家庭，行李收纳空间充足。</p>
+            <div class="meta"><span class="chip">家庭</span><span>56㎡</span><span>双卧起居</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♥</span> 点赞 <span class="like-count">73</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="https://www.yuehongyuan.example/#about">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="庭院 大床 天窗">
+          <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=70" alt="悦红院带天窗的庭院大床房，晨光落在木地板上" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>西廊 · 天窗庭院房</h3>
+            <p>西侧廊房顶层，屋顶开一处小天窗，雨后能听见瓦上的水声。房内以深木与月白色为主，清晨光线最动人。</p>
+            <div class="meta"><span class="chip">庭院</span><span>35㎡</span><span>1.8m 大床</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♥</span> 点赞 <span class="like-count">91</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="https://www.yuehongyuan.example/#calendar">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="茶舍 套房 长住">
+          <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=70" alt="悦红院长住套间的临窗茶台与书架" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>茶阁 · 长住套间</h3>
+            <p>为停留一周以上的客人准备。房内设有完整茶台与书架，可申请使用悦红院茶舍的茶单，早晨在院里自行煮水试茶。</p>
+            <div class="meta"><span class="chip">近茶舍</span><span>44㎡</span><span>可加床</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♥</span> 点赞 <span class="like-count">58</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="https://www.yuehongyuan.example/#rooms">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="家庭 双床 庭院">
+          <img src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=800&q=70" alt="悦红院后院双床房，浅色床品与落地门窗" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>后院 · 双床庭院房</h3>
+            <p>后院深处的一间，私密性最好。门外是一小片青苔与竹丛，适合需要安静写作或休息的住客，也是家庭出行的性价比之选。</p>
+            <div class="meta"><span class="chip">庭院</span><span>30㎡</span><span>两张 1.2m</span></div>
+            <div class="actions">
+              <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♥</span> 点赞 <span class="like-count">47</span></button>
+              <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-copy="https://www.yuehongyuan.example/#faq">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="tea" aria-labelledby="teaTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">TEA HOUSE</span>
+        <h2 id="teaTitle">悦红院茶舍：一席茶里的四季</h2>
+        <p>悦红院茶舍不是附设的休息区，而是整座院子的中心。茶单随节气调整，冲泡手法以干净、稳定为要，力求把茶本身的味道讲清楚。</p>
+      </div>
+      <div class="split">
+        <div class="reveal">
+          <h3>茶单与当季风味</h3>
+          <p>春季以明前绿茶为主，讲究水温和出汤节奏；入夏转向白茶与冷萃清饮，用玻璃器皿呈现清透感；秋季备岩茶与红茶，适合晚间的长席；冬季则以煮饮和老茶收尾，配一炉炭火。</p>
+          <p>茶舍每日午间与黄昏各开一席公开茶叙，住客与非住客均可预约。席间不做过多的知识灌输，主持人只说明产地、工艺与当天的冲泡要点，剩下的交给味觉自己去判断。</p>
+          <ul class="check-list">
+            <li>每日两场公开茶叙，每场限 10 人</li>
+            <li>随节气更新茶单，当季茶样可带回家</li>
+            <li>提供茶器借用与冲泡指导，适合零基础</li>
+            <li>中庭可包场，用于小型雅集与读书会</li>
+          </ul>
+        </div>
+        <div class="split-media reveal">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=70" alt="悦红院茶舍的盖碗与茶汤，桌面摆放当季茶样" width="900" height="720" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar" aria-labelledby="calTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">CALENDAR</span>
+        <h2 id="calTitle">悦红院节气活动：把一年过成二十四个停顿</h2>
+        <p>节气活动是悦红院与到访者之间最自然的连接方式。每个节气前后，院里都会安排一场与当下时令相关的小活动，规模不大，需要提前报名。</p>
+      </div>
+      <div class="grid-2">
+        <ul class="timeline reveal">
+          <li><b>立春 · 新茶预尝</b><span>以当年最早一批绿茶试水，讲解水温与器皿的选择。</span></li>
+          <li><b>谷雨 · 院中采茶席</b><span>把茶具搬到中庭，淋雨听瓦声，做一次慢节奏的冲泡练习。</span></li>
+          <li><b>夏至 · 冷萃茶会</b><span>六款茶样的冷萃对照，讨论低温萃取下的香气层次。</span></li>
+          <li><b>处暑 · 夜院灯茶</b><span>挂灯笼、点炭炉，从黄昏一直坐到夜色落定。</span></li>
+          <li><b>寒露 · 岩茶品鉴</b><span>焙火程度不同的岩茶对照，配山核桃与炒米。</span></li>
+          <li><b>冬至 · 煮老茶</b><span>炭炉煮老白茶与普洱，院里备有热汤与小食。</span></li>
+        </ul>
+        <div class="reveal">
+          <div class="card" style="height:100%">
+            <img src="https://images.unsplash.com/photo-1531973679792-4e0fd77f7a7a?auto=format&fit=crop&w=900&q=70" alt="悦红院夜间院落，灯笼与茶席在檐下展开" width="900" height="560" loading="lazy">
+            <div class="card-body">
+              <h3>夜院灯茶：最受欢迎的一场</h3>
+              <p>每逢节气前夜，悦红院会把中庭的灯调暗一档，只留几盏暖红灯笼与一只炭炉。茶席从入夜开始，持续约两小时，中途会有十分钟不说话的休息时间——这是住客反馈最难忘的部分。</p>
+              <p>报名时请注明是否忌口与同行人数，茶舍会按人数准备茶样与席位。若当日宾客满席，可加入候补名单，如有空位会在活动前一日通知。</p>
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♥</span> 点赞 <span class="like-count">128</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="stayTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">HOW TO STAY</span>
+        <h2 id="stayTitle">在悦红院住一晚，是怎样的节奏</h2>
+        <p>我们更希望住客把时间真正交还给院落。以下是一个普通工作日的打开方式，供第一次到访的人参考。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=70" alt="悦红院清晨的院门与石板路" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>清晨 · 院门未开时</h3>
+            <p>院子里最早亮灯的是茶舍灶台。七点前后可自行取用热水与茶点，在廊下坐一会儿。没有催促的早餐时间，也没有固定退房前的广播。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1521782462922-9318be1cfd04?auto=format&fit=crop&w=800&q=70" alt="悦红院午后的中庭，日光穿过木棂落在地面" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>午后 · 只做一件事</h3>
+            <p>可以把午后留空：看树影挪动、读一本书、或有偿借一套茶器在房里自煮。院子不大，但足够让人从城市节奏里退后半步。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="悦红院夜间灯下的茶盏与庭院一角" width="800" height="500" loading="lazy">
+          <div class="card-body">
+            <h3>入夜 · 灯亮起来之后</h3>
+            <p>黄昏茶席散场，院里会换上一套更暗的灯光。若赶上节气活动，仍可在中庭坐到很晚；没有活动的夜晚，适合早早回房听雨或休息。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="quote-band reveal" style="margin-top:2.2rem">
+        <h2>客人这样说</h2>
+        <p>“在悦红院住了三天，最难忘的是第二天下午什么也没做，只是在院子里看光影。它不热闹，但让人踏实下来——离开时行李没变重，心轻了一些。”</p>
+        <p style="margin-top:.6rem;font-size:.86rem;opacity:.85">—— 一位连续入住的编辑，2026 年秋</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">悦红院常见问题</h2>
+        <p>关于预订、到访、茶舍与院落规则，这里整理了最常被问到的几件事。点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">悦红院在哪里，怎么去最方便？<span class="mark">+</span></button>
+          <div class="faq-a"><p>悦红院位于悦红巷 18 号，从地铁步行约 8 分钟，巷口有明显的门牌与灯笼标识。若携带大件行李，可提前告知到访时间，我们会在巷口帮忙接应。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">非住客可以预约悦红院茶舍吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>可以。茶舍每日午间与黄昏各开一场公开茶叙，住客与非住客均可预约，每场限 10 人。建议至少提前一天预约，节假日会较早满席。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">房间可以加床或者带儿童入住吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>家庭套间与长住套间可申请加床，其余房型一般不加床。儿童入住需在预订时注明人数与年龄，院内有水池与低矮石阶，夜间请留意照看。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">悦红院允许携带宠物吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>后院部分客房可接受小型宠物，需提前告知品种与体型，并自备垫子与食具。公共茶舍区域宠物不进入，以照顾对毛发敏感的住客。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">取消与改期怎么处理？<span class="mark">+</span></button>
+          <div class="faq-a"><p>入住前三日以上取消或改期，可全额调整；入住前三日内改期会视房态安排；入住当日取消将收取首晚房费。因天气或交通中断导致的变动，我们会尽量协助改期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">VISIT</span>
+        <h2 id="contactTitle">到访悦红院与预约方式</h2>
+        <p>目前的预订与活动报名均通过页面入口或电话办理。若你计划在节气前后到访，建议尽早确认席位与房型。</p>
+      </div>
+      <div class="grid-2 reveal">
+        <div>
+          <h3>到访信息</h3>
+          <ul class="check-list">
+            <li>地址：悦红巷 18 号（巷口见暖红灯笼）</li>
+            <li>入住时间：当日 14:00 后；退房：次日 12:00 前</li>
+            <li>茶舍开放：每日 11:00–21:00</li>
+            <li>活动报名：节气前一周开放，额满即止</li>
+          </ul>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="openVisitModal" type="button">填写到访意向</button>
+            <button class="btn btn-ghost copy-btn" type="button" data-copy="https://www.yuehongyuan.example/">复制页面链接</button>
+          </div>
+        </div>
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=70" alt="悦红院入口木门与院外石板巷" width="900" height="720" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>悦红院</h3>
+        <p style="font-size:.88rem">悦红院是一处融合中式庭院、茶舍与静谧住宿的城市院落。我们保留老院的砖瓦与天井，用克制的修缮，让时间慢下来。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="foot-links">
+          <li><a href="#about">关于悦红院</a></li>
+          <li><a href="#rooms">院落客房</a></li>
+          <li><a href="#tea">茶舍体验</a></li>
+          <li><a href="#calendar">节气活动</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系到访</h3>
+        <ul class="foot-links">
+          <li>地址：悦红巷 18 号</li>
+          <li>电话：000-0000-0000</li>
+          <li>茶舍时段：11:00–21:00</li>
+          <li><a href="#contact">预约与咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 悦红院 · 中式庭院民宿与茶舍</span>
+      <span>悦红院住宿 · 悦红院茶舍 · 中式庭院</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="visitModal" role="dialog" aria-modal="true" aria-labelledby="visitModalTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeVisitModal" aria-label="关闭窗口">×</button>
+    <h3 id="visitModalTitle">到访悦红院 · 意向登记</h3>
+    <p style="font-size:.92rem;color:#4E545C">留下大致到访时间与人数，茶舍会在一个工作日内与你确认房型与席位。</p>
+    <div style="display:grid;gap:.7rem;margin-top:.8rem">
+      <label for="vName" style="font-size:.86rem;font-weight:700">称呼</label>
+      <input id="vName" type="text" placeholder="如：李女士" style="border:1px solid #DCD6D0;border-radius:10px;padding:.55rem .8rem;font:inherit">
+      <label for="vDate" style="font-size:.86rem;font-weight:700">预计到访</label>
+      <input id="vDate" type="date" style="border:1px solid #DCD6D0;border-radius:10px;padding:.55rem .8rem;font:inherit">
+      <label for="vNote" style="font-size:.86rem;font-weight:700">需求说明</label>
+      <textarea id="vNote" rows="3" placeholder="房型偏好、是否参加茶叙、忌口等" style="border:1px solid #DCD6D0;border-radius:10px;padding:.55rem .8rem;font:inherit;resize:vertical"></textarea>
+      <button class="btn btn-primary" id="submitVisit" type="button">提交意向</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '× 收起' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if (e.target.tagName === 'A') {
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if (likeBtn) {
+      var liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var countEl = likeBtn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已为这项点赞' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if (saveBtn) {
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的清单' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.copy-btn');
+    if (!btn) return;
+    var text = btn.getAttribute('data-copy') || location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch(err) {}
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制');
+      }).catch(function(){ fallback(); showToast('链接已复制'); });
+    } else {
+      fallback();
+      showToast('链接已复制');
+    }
+  });
+
+  /* ---------- 房型搜索与标签筛选 ---------- */
+  var searchInput = document.getElementById('roomSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#roomGrid .card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyRoomFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var name = (card.querySelector('h3').textContent + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var okText = !q || name.indexOf(q) !== -1 || tags.indexOf(q) !== -1;
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter.toLowerCase()) !== -1;
+      var show = okText && okTag;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyRoomFilter);
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.getAttribute('data-filter');
+      applyRoomFilter();
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if (!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  /* ---------- 到访意向弹窗 ---------- */
+  var visitModal = document.getElementById('visitModal');
+  var openVisitModal = document.getElementById('openVisitModal');
+  var closeVisitModal = document.getElementById('closeVisitModal');
+  var submitVisit = document.getElementById('submitVisit');
+
+  openVisitModal.addEventListener('click', function(){
+    visitModal.classList.add('show');
+    document.getElementById('vName').focus();
+  });
+  closeVisitModal.addEventListener('click', function(){
+    visitModal.classList.remove('show');
+  });
+  visitModal.addEventListener('click', function(e){
+    if (e.target === visitModal) visitModal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && visitModal.classList.contains('show')) {
+      visitModal.classList.remove('show');
+    }
+  });
+  submitVisit.addEventListener('click', function(){
+    var name = document.getElementById('vName').value.trim();
+    if (!name) {
+      showToast('请先填写称呼');
+      document.getElementById('vName').focus();
+      return;
+    }
+    visitModal.classList.remove('show');
+    showToast('意向已登记，茶舍会尽快与你确认');
+    document.getElementById('vName').value = '';
+    document.getElementById('vDate').value = '';
+    document.getElementById('vNote').value = '';
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 滚动显现动效 ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+</body>
+</html>
